@@ -95,8 +95,8 @@ Returns filename without path or extension.
 ```javascript
 (async () => {
   try {
-    let name = await COMMON.nameofFile("/path/to/test.txt");
-    console.log(name);    // Writes "text" to STDOUT
+    let name = await COMMON.nameofFile("/path/to/nameOfThisFile.txt");
+    console.log(name);    // Writes "nameOfThisFile" to STDOUT
   } catch (err) {
     console.error(err);   // Writes error to STDERR
   }
