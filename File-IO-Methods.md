@@ -1,3 +1,5 @@
+<a id="loadFile"></a>
+
 ### loadFile :: filename:STRING, encoding:STRING|NULL -> PROMISE(STRING|BUFFER)
 Reads file from given filename using given encoding, returning promise of that file. If encoding is NULL,
 then file is read as a binary [Buffer](https://nodejs.org/api/buffer.html#buffer_class_buffer) object.
