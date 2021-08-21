@@ -21,11 +21,11 @@ All methods currently supported by **common-fn-js**
 _For more file methods, I recommend [fs-extra](https://www.npmjs.com/package/fs-extra)_
 
 ## Functional Programming Methods
-- [composeAll](#composeAll)
-- [flatten](#flatten)
-- [assoc](#assoc)
-- [rassoc](#rassoc)
-- [foldObj](#foldObj)
+- [composeAll](https://github.com/mastergray/common-fn-js/wiki/Functional-Programming-Methods#composeAll)
+- [flatten](https://github.com/mastergray/common-fn-js/wiki/Functional-Programming-Methods#flatten)
+- [assoc](https://github.com/mastergray/common-fn-js/wiki/Functional-Programming-Methods#assoc)
+- [rassoc](https://github.com/mastergray/common-fn-js/wiki/Functional-Programming-Methods#rassoc)
+- [foldObj](https://github.com/mastergray/common-fn-js/wiki/Functional-Programming-Methods#foldObj)
 
 ## Parsing Methods
 - [parseArray](#parseArray)
