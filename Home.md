@@ -14,8 +14,8 @@ All methods currently supported by **common-fn-js**
 - [writeText](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#writeText)
 - [writeJSON](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#writeJSON)
 - [nameOfFile](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#nameOfFile)
+- [fileStats](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#fileStats)
 - [readDir](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#readDir)
-- [fileStats](#fileStats)
 - [listFiles](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#listFiles)
 
 _For more file methods, I recommend [fs-extra](https://www.npmjs.com/package/fs-extra)_
