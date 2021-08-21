@@ -1,6 +1,6 @@
 All methods currently supported by **common-fn-js**
 
-## File I/O methods*
+## File IO Methods
 - [loadFile](#loadFile)
 - [loadText](#loadText)
 - [loadJSON](#loadJSON)
@@ -12,7 +12,7 @@ All methods currently supported by **common-fn-js**
 - [fileStats](#fileStats)
 - [listFiles](#listFiles)
 
-_*For more file methods, I recommend [fs-extra](https://www.npmjs.com/package/fs-extra)_
+_For more file methods, I recommend [fs-extra](https://www.npmjs.com/package/fs-extra)_
 
 ## Functional Programming Methods
 - [composeAll](#composeAll)
