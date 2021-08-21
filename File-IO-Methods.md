@@ -1,3 +1,9 @@
+All examples assume **common-fn-js** has been included as: 
+
+```javascript
+const COMMON = require("common-fn-js");
+```
+
 <a id="loadFile"></a>
 
 ### loadFile :: filename:STRING, encoding:STRING|NULL -> PROMISE(STRING|BUFFER)
