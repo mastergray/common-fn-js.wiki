@@ -28,8 +28,8 @@ _For more file methods, I recommend [fs-extra](https://www.npmjs.com/package/fs-
 - [foldObj](https://github.com/mastergray/common-fn-js/wiki/Functional-Programming-Methods#foldObj)
 
 ## Parsing Methods
-- [parseArray](#parseArray)
-- [parseObj](#parseObj)
+- [parseArray](https://github.com/mastergray/common-fn-js/wiki/Parsing-Methods#parseArray)
+- [parseObj](https://github.com/mastergray/common-fn-js/wiki/Parsing-Methods#parseObj)
 
 ## Time & Date Methods
 - [Timer](#timer)
