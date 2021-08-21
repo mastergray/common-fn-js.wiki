@@ -1,5 +1,11 @@
 All methods currently supported by **common-fn-js**
 
+## CLI Methods
+- [VARGS](#vargs)
+- [log](#log)
+- [err](#err)
+- [execAsync](#execAsync)
+
 ## File IO Methods
 - [loadFile](#loadFile)
 - [loadText](#loadText)
@@ -21,17 +27,11 @@ _For more file methods, I recommend [fs-extra](https://www.npmjs.com/package/fs-
 - [rassoc](#rassoc)
 - [foldObj](#foldObj)
 
-## CLI Methods
-- [VARGS](#vargs)
-- [log](#log)
-- [err](#err)
-- [execAsync](#execAsync)
+## Parsing Methods
+- [parseArray](#parseArray)
+- [parseObj](#parseObj)
 
 ## Time & Date Methods
 - [Timer](#timer)
 - [timeFormat](#timeFormat)
 - [timestamp](#timestamp)
-
-## Parsing Methods
-- [parseArray](#parseArray)
-- [parseObj](#parseObj)
