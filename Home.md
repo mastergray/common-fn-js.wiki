@@ -1,10 +1,10 @@
 All methods currently supported by **common-fn-js**
 
 ## CLI Methods
-- [VARGS](#vargs)
-- [log](#log)
-- [err](#err)
-- [execAsync](#execAsync)
+- [VARGS](https://github.com/mastergray/common-fn-js/wiki/CLI-Methods#vargs)
+- [log](https://github.com/mastergray/common-fn-js/wiki/CLI-Methods#log)
+- [err](https://github.com/mastergray/common-fn-js/wiki/CLI-Methods#err)
+- [execAsync](https://github.com/mastergray/common-fn-js/wiki/CLI-Methods#execAsync)
 
 ## File IO Methods
 - [loadFile](#loadFile)
