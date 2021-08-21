@@ -16,7 +16,7 @@ mathOps(5); // Returns 15;
 
 <a id="flatten"></a>
 
-### flatten :: [[a]] -> [a]
+### flatten :: [ [ a ] ] -> [a]
 Returns a single array of elements from an array that may contain other arrays.
 
 ```javascript
