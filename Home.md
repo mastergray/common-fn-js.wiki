@@ -7,16 +7,16 @@ All methods currently supported by **common-fn-js**
 - [execAsync](https://github.com/mastergray/common-fn-js/wiki/CLI-Methods#execAsync)
 
 ## File IO Methods
-- [loadFile](#loadFile)
-- [loadText](#loadText)
-- [loadJSON](#loadJSON)
-- [writeFile](#writeFile)
-- [writeText](#writeText)
-- [writeJSON](#writeJSON)
-- [nameOfFile](#nameOfFile)
-- [readDir](#readDir)
+- [loadFile](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#loadFile)
+- [loadText](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#loadText)
+- [loadJSON](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#loadJSON)
+- [writeFile](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#writeFile)
+- [writeText](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#writeText)
+- [writeJSON](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#writeJSON)
+- [nameOfFile](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#nameOfFile)
+- [readDir](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#readDir)
 - [fileStats](#fileStats)
-- [listFiles](#listFiles)
+- [listFiles](https://github.com/mastergray/common-fn-js/wiki/File-IO-Methods#listFiles)
 
 _For more file methods, I recommend [fs-extra](https://www.npmjs.com/package/fs-extra)_
 
