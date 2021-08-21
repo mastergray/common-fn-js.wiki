@@ -32,6 +32,6 @@ _For more file methods, I recommend [fs-extra](https://www.npmjs.com/package/fs-
 - [parseObj](https://github.com/mastergray/common-fn-js/wiki/Parsing-Methods#parseObj)
 
 ## Time & Date Methods
-- [Timer](#timer)
-- [timeFormat](#timeFormat)
-- [timestamp](#timestamp)
+- [Timer](https://github.com/mastergray/common-fn-js/wiki/Time-&-Date-Methods#timer)
+- [timeFormat](https://github.com/mastergray/common-fn-js/wiki/Time-&-Date-Methods#timeFormat)
+- [timestamp](https://github.com/mastergray/common-fn-js/wiki/Time-&-Date-Methods#timestamp)
