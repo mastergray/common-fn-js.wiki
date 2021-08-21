@@ -27,7 +27,7 @@ _For more file methods, I recommend [fs-extra](https://www.npmjs.com/package/fs-
 - [err](#err)
 - [execAsync](#execAsync)
 
-## Time/Date Methods
+## Time & Date Methods
 - [Timer](#timer)
 - [timeFormat](#timeFormat)
 - [timestamp](#timestamp)
