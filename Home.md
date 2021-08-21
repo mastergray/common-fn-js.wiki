@@ -1,3 +1,5 @@
+All methods currently supported by **common-fn-js**
+
 ## File I/O methods*
 - [loadFile](#loadFile)
 - [loadText](#loadText)
