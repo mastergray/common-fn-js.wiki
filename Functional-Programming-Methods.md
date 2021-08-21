@@ -1,4 +1,4 @@
-<a id="compseAll"></a>
+<a id="composeAll"></a>
 
 ### composeAll :: [a->a] -> a->a
 Transforms a list of unary functions into a single unary function.
