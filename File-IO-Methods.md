@@ -89,18 +89,12 @@ COMMON.writeText("data.json", {"a":1}).then(filename=>{
 ```
 <a id="nameOfFile"></a>
 
-### nameOfFile :: filename:STRING -> PROMISE(STRING)
+### nameOfFile :: filename:STRING -> STRING
 Returns filename without path or extension.
 
 ```javascript
-(async () => {
-  try {
-    let name = await COMMON.nameofFile("/path/to/nameOfThisFile.txt");
-    console.log(name);    // Writes "nameOfThisFile" to STDOUT
-  } catch (err) {
-    console.error(err);   // Writes error to STDERR
-  }
-})();
+let name = COMMON.nameofFile("/path/to/nameOfThisFile.txt");
+console.log(name);    // Writes "nameOfThisFile" to STDOUT
 ```
 
 <a id="fileStats"></a>
